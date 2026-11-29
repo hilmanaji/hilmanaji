@@ -29,7 +29,7 @@ processes into clean, working tools.
 
 ### 📊 GitHub Activity
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=hilmanaji&show_icons=false&hide=contribs&hide_rank=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="150" src="https://raw.githubusercontent.com/hilmanaji/hilmanaji/output/github-stats.svg" alt="GitHub stats" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hilmanaji&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
 
