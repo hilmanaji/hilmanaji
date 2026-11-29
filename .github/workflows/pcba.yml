@@ -23,7 +23,9 @@ jobs:
 
       - name: Render PCBA SVG from the contribution calendar
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # GH_PAT = your personal access token (read:user) so private-repo
+          # contributions are counted; falls back to the public-only token.
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         run: python .github/scripts/pcba_contrib.py "${{ github.repository_owner }}" dist/contribution-pcba.svg
 
       - name: Push to the output branch

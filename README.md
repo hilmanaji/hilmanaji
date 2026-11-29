@@ -36,6 +36,6 @@ processes into clean, working tools.
 <img alt="Contribution PCBA: pick &amp; place, reflow, AOI" src="https://raw.githubusercontent.com/hilmanaji/hilmanaji/output/contribution-pcba.svg" width="100%" />
 
 ### 📺 Elsewhere
-- YouTube — Telegram bot tutorials: [add link]
+- YouTube — Telegram bot tutorials: [@hilmanudinaji](https://www.youtube.com/hilmanudinaji)
 - LinkedIn: [hilmanudin-aji](https://linkedin.com/in/hilmanudin-aji/)
 - Email: hilman17aji@gmail.com
